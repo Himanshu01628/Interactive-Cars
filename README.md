@@ -1,4 +1,6 @@
-# 3D-Car-interactive - Mercedes-AMG Petronas F1 W14 3D Showcase
+# Interactive Cars — Mercedes-AMG F1 W14 3D Showcase
+
+An independent React and Three.js concept demo for exploring a 3D Formula 1 car. Scroll-driven camera movement, selectable viewpoints, and on-car callouts present aerodynamic and engineering details in an interactive web experience. This fan-made project is not affiliated with or endorsed by Mercedes-AMG or Formula 1.
 
 A 3D car modeled website with interactive animations, continuous scroll-driven exploration, and real-time telemetry effects. Best for automotive brands searching for high-end 3D web experiences.
 
