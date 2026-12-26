@@ -2,7 +2,9 @@
 
 An independent React and Three.js concept demo for exploring a 3D Formula 1 car. Scroll-driven camera movement, selectable viewpoints, and on-car callouts present aerodynamic and engineering details in an interactive web experience. This fan-made project is not affiliated with or endorsed by Mercedes-AMG or Formula 1.
 
-A 3D car modeled website with interactive animations, continuous scroll-driven exploration, and real-time telemetry effects. Best for automotive brands searching for high-end 3D web experiences.
+**Live demo:** [super-stappen.vercel.app](https://super-stappen.vercel.app)
+
+The experience is designed as a digital vehicle showcase: a continuously changing 3D camera view, component highlights, and data-led callouts help visitors explore the car rather than merely view a static render. Scroll progress advances through six exploration stages, while the viewpoint rail and scrubber allow direct navigation and optional auto-cruise provides a hands-free walkthrough. The telemetry-style values and presentation are part of the interactive showcase; do not treat them as official engineering measurements.
 
 ![Mercedes F1 W14 3D Showcase](./devtools_shot_next.png)
 
